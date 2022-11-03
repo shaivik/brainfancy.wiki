@@ -78,6 +78,7 @@ Consider using webhook based architecture in case response is not required synch
 <img src="https://i.ibb.co/M1Pt3Tf/webhook-drawio-1.png" alt="webhook-drawio-1" border="0">
 
 
+
 But before doing this we need to consider the amount of data which we will need to store in redis to perform this action. Bulk operations API calls in other worker should be avoided as it might lead to redis limits. 
 
 
